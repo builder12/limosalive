@@ -1,0 +1,103 @@
+/* Limos Alive shared page style. Loaded after the Mobirise styles. */
+.la{font-family:'Manrope',Arial,sans-serif;color:#151515;background:#fff;padding:80px 0}
+.la.la-tint{background:#f3f6fb}
+.la p{line-height:1.6}
+.la h1,.la h2,.la h3,.la .pb-h{font-family:'Oswald','Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.1;font-weight:600;margin:0}
+.la h2{font-size:clamp(2rem,5vw,3.2rem);color:#111}
+.la h3{font-size:1.5rem;color:#111;margin-bottom:10px}
+.la-eyebrow{color:#0A63FF;font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;margin:0 0 12px}
+.la-head{text-align:center;max-width:800px;margin:0 auto 44px}
+.la-head p:last-child{margin:16px 0 0;color:#444}
+.la-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.la-card{background:#fff;border:1px solid #e5e8ee;border-radius:22px;padding:26px;box-shadow:0 10px 30px rgba(10,20,40,.07);display:flex;flex-direction:column}
+.la-card img{width:100%;height:200px;object-fit:cover;border-radius:16px;margin-bottom:18px}
+.la-card p{margin:0 0 18px;color:#444}
+.la-card>:last-child{margin-bottom:0}
+.la-card .la-link{margin-top:auto;color:#0A63FF;font-weight:800;text-decoration:none}
+.la-num{width:52px;height:52px;border-radius:50%;background:#0A63FF;color:#fff;display:flex;align-items:center;justify-content:center;font:600 1.4rem 'Oswald',sans-serif;margin-bottom:18px}
+.la-btn,.la-btn-o{display:inline-block;border:2px solid #0A63FF;border-radius:999px;padding:13px 28px;font-weight:800;text-decoration:none;background:#0A63FF;color:#fff!important}
+.la-btn-o{background:transparent;color:#0A63FF!important}
+.la-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:36px 0 0}
+.la-hero{background-color:#0b0d12;background-size:cover;background-position:center;color:#fff;padding:90px 0}
+.la-hero h1{font-size:clamp(2.4rem,6vw,4.4rem);color:#fff}
+.la-hero .la-eyebrow{color:#9cc3ff}
+.la-hero-row{display:grid;grid-template-columns:1fr minmax(0,500px);gap:48px;align-items:center}
+.la-hero-row>div{min-width:0}
+.la-hero-text p{font-size:1.15rem;max-width:560px}
+.la-hero-text ul{list-style:none;padding:0;margin:20px 0 0;font-weight:700}
+.la-hero-text li{padding:4px 0}
+.la-hero-text li:before{content:"\2713";color:#9cc3ff;margin-right:10px}
+.la-hero-text a{color:#fff}
+/* Quote form */
+.la-quote{background:#fff;color:#111;border-radius:26px;padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.35);text-align:left}
+.la-quote h2{font-family:'Oswald','Arial Narrow',sans-serif;text-transform:uppercase;font-weight:600;font-size:1.8rem;line-height:1.1;margin:0 0 6px;color:#111}
+.la-quote .la-note{font-size:.95rem;color:#555;margin:0 0 18px}
+.la-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.la-fields>div{min-width:0}
+.la-fields .la-full{grid-column:1/-1}
+.la-quote label{display:block;font-size:.85rem;font-weight:800;margin:0 0 4px;color:#222}
+.la-quote input:not([type=hidden]),.la-quote textarea{width:100%;min-width:0;height:48px;border:1px solid #8b95a5;border-radius:12px;padding:0 12px;font:500 16px 'Manrope',Arial,sans-serif;background:#fff;color:#111;box-sizing:border-box;-webkit-appearance:none;appearance:none}
+.la-quote textarea{height:auto;min-height:130px;padding:12px;line-height:1.5;resize:vertical}
+.la-quote input:focus,.la-quote textarea:focus{outline:3px solid #9cc3ff;border-color:#0A63FF}
+.la-quote button{width:100%;margin:18px 0 0;border:0;border-radius:999px;background:#0A63FF;color:#fff;font:800 1.05rem 'Manrope',Arial,sans-serif;padding:15px}
+.la-quote button[disabled]{opacity:.6}
+.la-quote .la-call{text-align:center;margin:14px 0 0;font-weight:700}
+.la-quote .la-call a{color:#0A63FF}
+.la-wide{max-width:920px;margin:44px auto 0}
+/* City picker */
+.la-cities{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 24px;padding:0;list-style:none}
+.la-cities a{display:inline-block;padding:9px 16px;border:1px solid #c5d3ea;border-radius:999px;background:#fff;color:#0A4FD0;font-weight:700;text-decoration:none}
+.la-cities a:hover{background:#0A63FF;color:#fff}
+/* FAQ */
+.la-faq{max-width:860px;margin:0 auto}
+.la-faq details{border:1px solid #dfe4ec;border-radius:16px;background:#fff;margin-bottom:12px}
+.la-faq summary{cursor:pointer;padding:18px 22px;font-weight:800}
+.la-faq p{padding:0 22px 18px;margin:0;color:#444}
+.la-split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.la-split>*{min-width:0}
+.la-split iframe{width:100%;height:340px;border:0;border-radius:22px;background:#e9edf4}
+.la-split p a{color:#0A4FD0;font-weight:700}
+.la-times{list-style:none;padding:0;margin:0}
+.la-times li{border-left:3px solid #0A63FF;padding:0 0 18px 20px;line-height:1.6}
+.la-times strong{display:block}
+.la-close{background:#0A63FF;color:#fff;text-align:center}
+.la-close h2{color:#fff}
+.la-close .la-btn{background:#fff;border-color:#fff;color:#0A4FD0!important}
+.la-close .la-btn-o{border-color:#fff;color:#fff!important}
+/* Keep the footer from being slightly wider than a phone screen */
+body{overflow-x:clip}
+.cid-footerpartybus63f618 .row{margin-left:0;margin-right:0}
+@media(max-width:991px){.la-hero-row,.la-split{grid-template-columns:1fr;gap:32px}.la{padding:60px 0}.la-hero{padding:56px 0}}
+@media(max-width:480px){.la-quote{padding:22px 18px}}
+/* Fleet and vehicle pages */
+.la-crumb{font-size:.9rem;margin:0 0 18px;color:#dbe6fa}.la-crumb a{color:#fff}
+.la-hero .la-btn-o{border-color:#fff;color:#fff!important}
+.la-hero .la-actions{justify-content:flex-start;margin-top:28px}
+.la-tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.la-tile{display:block;border:1px solid #dfe4ec;border-radius:18px;overflow:hidden;background:#fff;color:#111;text-decoration:none;font-weight:800;text-align:center}
+.la-tile img{width:100%;height:120px;object-fit:cover;display:block}
+.la-tile span{display:block;padding:12px 8px}
+.la-tile:hover{border-color:#0A63FF;color:#0A4FD0}
+.la-vehicles{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,305px));justify-content:center;gap:24px}
+.la-cap{color:#0A4FD0!important;font-weight:800;margin:0 0 10px!important}
+.la-card .la-btn{margin-top:auto;align-self:flex-start}
+.la-bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;background:#0b1220;color:#fff;border-radius:22px;padding:22px 26px;margin-top:32px}
+.la-bar strong{font-size:1.15rem}.la-bar div{display:flex;flex-wrap:wrap;gap:12px}
+.la-bar .la-btn-o{border-color:#fff;color:#fff!important}
+.la-amen{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:center;margin-top:36px}
+.la-amen img{width:100%;height:190px;object-fit:cover;border-radius:18px}
+.la-amen ul,.la-list{margin:12px 0 0;padding-left:20px;line-height:1.9}
+.la-photo{width:100%;max-height:520px;object-fit:cover;border-radius:24px}
+.la-table{overflow-x:auto}
+.la-table table{width:100%;min-width:560px;border-collapse:collapse;background:#fff;border:1px solid #dfe4ec}
+.la-table th,.la-table td{padding:13px 16px;text-align:left;border-bottom:1px solid #e5e8ee}
+.la-table thead th{background:#0b1220;color:#fff}
+.la-table a{color:#0A4FD0;font-weight:800}
+.la-dark{background:#050505;color:#fff}.la-dark h2,.la-dark h3{color:#fff}.la-dark .la-head p:last-child{color:#d5d8de}
+.la-dark .la-card{background:#151515;border-color:#2b2b2b}.la-dark .la-card p{color:#d5d8de}.la-dark .la-cap{color:#8fbaff!important}
+@media(max-width:900px){.la-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.la-amen{grid-template-columns:1fr}}
+.la-talk .la-quote{border:1px solid #dfe4ec;box-shadow:0 10px 30px rgba(10,20,40,.1)}
+.la-talk{align-items:start}
+@media(max-width:640px){.la-vehicles{grid-template-columns:1fr}.la-table table{min-width:0;font-size:.92rem}.la-table th,.la-table td{padding:11px 10px}.la-table th:nth-child(2),.la-table td:nth-child(2){display:none}}
+
+@media(min-width:992px){.la-grid-3{grid-template-columns:repeat(3,1fr)}}
